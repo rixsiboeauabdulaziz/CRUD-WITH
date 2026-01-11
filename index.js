@@ -4,9 +4,10 @@ import productRouter from "./router/products.js"
 import countriesRoute from "./router/countries.js"
 import usersRouter from "./router/users.js"
 import categoriesRouter from "./router/categories.js"
+import cors from "cors";
 import dotenv from "dotenv"
 
-
+app.use(cors());   
 let app = express()
 dotenv.config()
 app.use(express.json())
